@@ -1,0 +1,14 @@
+name: Community Health
+on:
+  schedule:
+    - cron: '0 9 * * 1'  # Every Monday
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check stale issues
+        uses: actions/stale@v9
+        with:
+          days-before-stale: 60
+          days-before-close: 14

@@ -1,0 +1,10 @@
+name: Bug report
+description: Report a problem with the toolkit
+labels: ["bug"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
